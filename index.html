@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gaya Hidup Digital untuk Pelajar</title>
+  <meta name="description" content="Panduan gaya hidup digital: teknologi, komunikasi & keselamatan siber untuk pelajar sekolah menengah.">
+  <style>
+    :root{
+      --bg: #0b1220;
+      --card: #111827;
+      --muted: #9ca3af;
+      --accent: #2563eb;
+      --radius: 12px;
+      --text: #ffffff;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+      margin:0;
+      background:linear-gradient(180deg,var(--bg), #1f2937);
+      color:var(--muted);
+      display:flex;
+      justify-content:center;
+      padding:28px;
+      min-height:100vh;
+    }
+    .wrap{width:100%; max-width:980px}
+    header{display:flex; align-items:center; gap:14px; margin-bottom:18px}
+    .brand{display:flex; align-items:center; gap:12px}
+    .logo{
+      width:56px; height:56px; border-radius:12px;
+      background:linear-gradient(135deg,var(--accent), #7c3aed);
+      display:grid; place-items:center; color:white; font-weight:800; font-size:16px;
+    }
+    .hero{
+      background:var(--card); border-radius:var(--radius); padding:14px; overflow:hidden;
+      display:block;
+    }
+    .hero .hero-img{
+      width:100%; height:220px; object-fit:cover;
+      border-radius:10px; display:block; margin-bottom:12px; opacity:0.95
+    }
+    .hero h1{margin:6px 0 8px 0; font-size:24px; color:var(--text)}
+    .hero p{margin:0; color:var(--muted)}
+    .card{
+      background:var(--card); border-radius:12px; padding:16px;
+      box-shadow:0 10px 30px rgba(2,6,23,0.6); margin-top:14px
+    }
+    h2{font-size:18px; margin:0 0 10px 0; color:var(--text)}
+    p, li{color:var(--muted); line-height:1.45}
+    .center{text-align:center; margin-top:20px}
+    .btn{
+      display:inline-block; background:var(--accent); color:white;
+      padding:10px 18px; border-radius:10px; text-decoration:none; font-weight:700;
+      transition: background 0.3s ease;
+    }
+    .btn:hover{background:#1d4ed8}
+    .btn-group{display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin-bottom:26px}
+    /* Kuiz */
+    #quiz-section{display:none; background:var(--card); border-radius:12px; padding:20px; margin-top:20px;}
+    #quiz-section h2{text-align:center; color:var(--text);}
+    .question{font-size:18px; font-weight:600; color:var(--text); margin-bottom:16px;}
+    .option{
+      background:var(--accent); color:white; border:none;
+      display:block; width:100%; padding:10px; border-radius:10px;
+      text-align:left; margin-bottom:10px; font-weight:500;
+      cursor:pointer; transition:0.3s;
+    }
+    .option:hover{background:#1d4ed8;}
+    .feedback{margin-top:10px; font-weight:600;}
+    #next-btn{
+      display:none; background:#10b981; color:white;
+      padding:10px 18px; border-radius:10px; border:none;
+      margin-top:15px; cursor:pointer; font-weight:700;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <div class="brand">
+        <div class="logo">GHD</div>
+        <div>
+          <div style="font-weight:800; color:var(--text)">Gaya Hidup Digital</div>
+          <div style="font-size:13px; color:var(--muted)">Panduan untuk pelajar sekolah menengah</div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Pengenalan">
+        <img class="hero-img" src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?q=80&w=1600&auto=format&fit=crop" alt="Pelajar menggunakan peranti digital" />
+        <h1>Gaya Hidup Digital: Teknologi, Komunikasi &amp; Keselamatan</h1>
+        <p>Panduan ringkas untuk pelajar kekal produktif, selamat dan seimbang dalam dunia digital.</p>
+      </section>
+
+      <article class="card" id="penggunaan" aria-labelledby="penggunaan-heading">
+        <h2 id="penggunaan-heading">1. Penggunaan Teknologi dalam Kehidupan Harian</h2>
+        <p>Teknologi membantu pelajar belajar, berkomunikasi dan mengurus masa. Contoh: aplikasi pembelajaran, nota digital, dan alat pengurusan tugasan. Gunakan teknologi untuk memudahkan pembelajaran — tetapi kawal masa skrin supaya seimbang dengan aktiviti fizikal.</p>
+        <p style="margin-top:8px"><small style="color:var(--muted)">Sumber rujukan: <a href="https://www.motus.com/news/how-does-technology-impact-your-daily-life/" target="_blank" rel="noopener" style="color:lightblue">motus.com</a></small></p>
+      </article>
+
+      <article class="card" id="komunikasi" aria-labelledby="komunikasi-heading">
+        <h2 id="komunikasi-heading">2. Komunikasi Digital</h2>
+        <p>Komunikasi secara dalam talian (e-mel, mesej, platform kelas) memudahkan interaksi antara pelajar dan guru. Sentiasa jaga adab, jangan kongsikan maklumat palsu dan pilih platform yang sesuai untuk tugasan rasmi.</p>
+        <p style="margin-top:8px"><small style="color:var(--muted)">Sumber rujukan: <a href="https://www.health.harvard.edu/mindscape/for-young-people/social-connections/creating-a-healthy-digital-life" target="_blank" rel="noopener" style="color:lightblue">health.harvard.edu</a></small></p>
+      </article>
+
+      <article class="card" id="keselamatan" aria-labelledby="keselamatan-heading">
+        <h2 id="keselamatan-heading">3. Keselamatan Siber</h2>
+        <p>Keselamatan siber ialah langkah untuk melindungi maklumat peribadi dan aktiviti atas talian daripada ancaman seperti penggodam, virus dan penipuan. Salah satu ancaman utama ialah <strong>scammer</strong> — individu atau kumpulan yang cuba memperdaya pengguna untuk mendapatkan maklumat atau wang melalui mesej palsu, panggilan telefon atau laman web tiruan. Sentiasa semak kesahihan sesuatu pautan sebelum klik, dan jangan mudah percaya tawaran yang terlalu menarik.</p>
+        <div style="margin-top:12px">
+          <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:8px;">
+            <iframe src="https://www.youtube.com/embed/Ynok_OFAcXU"
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"
+                    title="Keselamatan Siber - Scammer"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+          </div>
+        </div>
+      </article>
+
+      <div class="btn-group">
+        <a class="btn" href="https://www.un.org/en/un75/impact-digital-technologies" target="_blank" rel="noopener">Ketahui Lebih Lanjut</a>
+        <button class="btn" id="start-quiz">Mulakan Kuiz</button>
+      </div>
+
+      <!-- Bahagian Kuiz -->
+      <section id="quiz-section">
+        <h2>Kuiz Gaya Hidup Digital</h2>
+        <div id="quiz-container"></div>
+        <div class="feedback" id="feedback"></div>
+        <button id="next-btn">Soalan Seterusnya</button>
+      </section>
+    </main>
+
+    <footer style="text-align:center; color:var(--muted); font-size:13px; margin-top:8px">
+      &copy; 2025 Panduan Gaya Hidup Digital untuk Pelajar
+    </footer>
+  </div>
+
+  <script>
+    const quizData = [
+      {
+        question: "Apakah maksud keselamatan siber?",
+        options: [
+          "Melindungi maklumat dan data dalam talian",
+          "Menghabiskan masa di media sosial",
+          "Menggunakan aplikasi hiburan"
+        ],
+        correct: 0
+      },
+      {
+        question: "Apakah contoh komunikasi digital yang beretika?",
+        options: [
+          "Menghantar mesej berbaur negatif",
+          "Menjawab e-mel guru dengan sopan",
+          "Menyebarkan maklumat tanpa semak"
+        ],
+        correct: 1
+      },
+      {
+        question: "Apakah cara terbaik menggunakan teknologi secara seimbang?",
+        options: [
+          "Belajar dan berehat tanpa had masa skrin",
+          "Gunakan teknologi hanya untuk permainan",
+          "Bahagikan masa antara skrin dan aktiviti fizikal"
+        ],
+        correct: 2
+      }
+    ];
+
+    const quizSection = document.getElementById("quiz-section");
+    const startBtn = document.getElementById("start-quiz");
+    const quizContainer = document.getElementById("quiz-container");
+    const feedback = document.getElementById("feedback");
+    const nextBtn = document.getElementById("next-btn");
+
+    let currentQuestion = 0;
+    let answered = false;
+
+    startBtn.addEventListener("click", () => {
+      quizSection.style.display = "block";
+      startBtn.style.display = "none";
+      showQuestion();
+    });
+
+    function showQuestion() {
+      const q = quizData[currentQuestion];
+      quizContainer.innerHTML = `
+        <div class="question">${currentQuestion + 1}. ${q.question}</div>
+        ${q.options.map((opt, i) => `<button class="option" data-index="${i}">${opt}</button>`).join("")}
+      `;
+      feedback.textContent = "";
+      nextBtn.style.display = "none";
+
+      document.querySelectorAll(".option").forEach(btn => {
+        btn.addEventListener("click", () => checkAnswer(btn));
+      });
+    }
+
+    function checkAnswer(button) {
+      if (answered) return;
+      answered = true;
+      const index = parseInt(button.dataset.index);
+      const correctIndex = quizData[currentQuestion].correct;
+      if (index === correctIndex) {
+        feedback.textContent = "✅ Betul!";
+        feedback.style.color = "#10b981";
+      } else {
+        feedback.textContent = "❌ Salah. Jawapan betul: " + quizData[currentQuestion].options[correctIndex];
+        feedback.style.color = "#ef4444";
+      }
+      nextBtn.style.display = "inline-block";
+    }
+
+    nextBtn.addEventListener("click", () => {
+      currentQuestion++;
+      if (currentQuestion < quizData.length) {
+        answered = false;
+        showQuestion();
+      } else {
+        quizContainer.innerHTML = "<h3 style='color:white;text-align:center'>Tahniah! Anda telah menamatkan kuiz 🎉</h3>";
+        feedback.textContent = "";
+        nextBtn.style.display = "none";
+      }
+    });
+  </script>
+</body>
+</html>
